@@ -1,0 +1,20 @@
+
+
+// TODO implement logging
+
+// TODO implement subtasks
+
+// TODO Angular fron end
+
+// TODO Docker
+
+// TODO SQLite Database
+
+
+
+// XXX email for password , account validation
+
+// XXX AWS hosting (scalability)
+
+// XXX Javadocs
+
